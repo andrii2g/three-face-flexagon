@@ -1,0 +1,276 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297" role="img" aria-labelledby="title description">
+  <title id="title">Three-Face Flexagon</title>
+  <desc id="description">A printable cutout with assembly steps and previews of the three assembled faces.</desc>
+  <style>@page { size: A4 portrait; margin: 0; }
+text { fill: #182539; font-family: system-ui, sans-serif; }
+.cut, .crease, .fold, .guide, .divider { fill: none; }
+.cut { stroke: #182539; stroke-width: .55; stroke-linejoin: round; }
+.crease { stroke: #697484; stroke-width: .27; stroke-dasharray: 1.1 .9; }
+.fold { stroke: #182539; stroke-width: .48; stroke-dasharray: 2.6 1.3; }
+.guide, .divider { stroke: #929cab; stroke-width: .28; }
+.patch-label { font-weight: 650; }
+.face-number { fill: #425065; }
+.preview-patch { stroke: #526075; stroke-width: .28; stroke-linejoin: round; }
+.step-badge { fill: white; stroke: #182539; stroke-width: .35; }
+</style>
+  <rect width="210" height="297" fill="white" />
+  <text x="17" y="24" font-size="10" font-weight="750">Three-Face Flexagon</text>
+  <text x="17" y="34" font-size="3.6">Print one-sided on A4 at actual size (100%).</text>
+  <polyline points="17.000,43.000 24.000,43.000" class="cut" />
+  <text x="26" y="44" font-size="3.2">Cut</text>
+  <polyline points="43.000,43.000 50.000,43.000" class="crease" />
+  <text x="52" y="44" font-size="3.2">Crease</text>
+  <polyline points="76.000,43.000 83.000,43.000" class="fold" />
+  <text x="85" y="44" font-size="3.2">Assembly fold</text>
+  <g id="net">
+    <g data-patch="front-1" data-face="tape">
+      <polygon points="17.000,83.000 33.000,55.287 49.000,83.000" fill="#f0f1f3" />
+      <text x="33.0" y="73.762395692966" font-size="3.4" text-anchor="middle" class="patch-label">TAPE</text>
+    </g>
+    <g data-patch="front-2" data-face="2">
+      <polygon points="33.000,55.287 49.000,83.000 65.000,55.287" fill="#cce9de" />
+      <text x="49.0" y="64.52479138593198" font-size="3.4" text-anchor="middle" class="patch-label">MOON</text>
+      <text x="49.0" y="67.77479138593198" font-size="2.5" text-anchor="middle" class="face-number">2</text>
+    </g>
+    <g data-patch="front-3" data-face="3">
+      <polygon points="49.000,83.000 65.000,55.287 81.000,83.000" fill="#e2dcfa" />
+      <text x="65.0" y="73.762395692966" font-size="3.4" text-anchor="middle" class="patch-label">STAR</text>
+      <text x="65.0" y="77.012395692966" font-size="2.5" text-anchor="middle" class="face-number">3</text>
+    </g>
+    <g data-patch="front-4" data-face="3">
+      <polygon points="65.000,55.287 81.000,83.000 97.000,55.287" fill="#e2dcfa" />
+      <text x="81.0" y="64.52479138593198" font-size="3.4" text-anchor="middle" class="patch-label">STAR</text>
+      <text x="81.0" y="67.77479138593198" font-size="2.5" text-anchor="middle" class="face-number">3</text>
+    </g>
+    <g data-patch="front-5" data-face="1">
+      <polygon points="81.000,83.000 97.000,55.287 113.000,83.000" fill="#fde6ae" />
+      <text x="97.0" y="73.762395692966" font-size="3.4" text-anchor="middle" class="patch-label">SUN</text>
+      <text x="97.0" y="77.012395692966" font-size="2.5" text-anchor="middle" class="face-number">1</text>
+    </g>
+    <g data-patch="front-6" data-face="1">
+      <polygon points="97.000,55.287 113.000,83.000 129.000,55.287" fill="#fde6ae" />
+      <text x="113.0" y="64.52479138593198" font-size="3.4" text-anchor="middle" class="patch-label">SUN</text>
+      <text x="113.0" y="67.77479138593198" font-size="2.5" text-anchor="middle" class="face-number">1</text>
+    </g>
+    <g data-patch="front-7" data-face="2">
+      <polygon points="113.000,83.000 129.000,55.287 145.000,83.000" fill="#cce9de" />
+      <text x="129.0" y="73.762395692966" font-size="3.4" text-anchor="middle" class="patch-label">MOON</text>
+      <text x="129.0" y="77.012395692966" font-size="2.5" text-anchor="middle" class="face-number">2</text>
+    </g>
+    <g data-patch="front-8" data-face="2">
+      <polygon points="129.000,55.287 145.000,83.000 161.000,55.287" fill="#cce9de" />
+      <text x="145.0" y="64.52479138593198" font-size="3.4" text-anchor="middle" class="patch-label">MOON</text>
+      <text x="145.0" y="67.77479138593198" font-size="2.5" text-anchor="middle" class="face-number">2</text>
+    </g>
+    <g data-patch="front-9" data-face="3">
+      <polygon points="145.000,83.000 161.000,55.287 177.000,83.000" fill="#e2dcfa" />
+      <text x="161.0" y="73.762395692966" font-size="3.4" text-anchor="middle" class="patch-label">STAR</text>
+      <text x="161.0" y="77.012395692966" font-size="2.5" text-anchor="middle" class="face-number">3</text>
+    </g>
+    <g data-patch="front-10" data-face="tape">
+      <polygon points="161.000,55.287 177.000,83.000 193.000,55.287" fill="#f0f1f3" />
+      <text x="177.0" y="64.52479138593198" font-size="3.4" text-anchor="middle" class="patch-label">TAPE</text>
+    </g>
+    <g data-patch="back-1" data-face="3">
+      <polygon points="17.000,83.000 33.000,110.713 49.000,83.000" fill="#e2dcfa" />
+      <text x="33.0" y="92.237604307034" font-size="3.4" text-anchor="middle" class="patch-label">STAR</text>
+      <text x="33.0" y="95.487604307034" font-size="2.5" text-anchor="middle" class="face-number">3</text>
+    </g>
+    <g data-patch="back-2" data-face="1">
+      <polygon points="33.000,110.713 49.000,83.000 65.000,110.713" fill="#fde6ae" />
+      <text x="49.0" y="101.47520861406802" font-size="3.4" text-anchor="middle" class="patch-label">SUN</text>
+      <text x="49.0" y="104.72520861406802" font-size="2.5" text-anchor="middle" class="face-number">1</text>
+    </g>
+    <g data-patch="back-3" data-face="1">
+      <polygon points="49.000,83.000 65.000,110.713 81.000,83.000" fill="#fde6ae" />
+      <text x="65.0" y="92.237604307034" font-size="3.4" text-anchor="middle" class="patch-label">SUN</text>
+      <text x="65.0" y="95.487604307034" font-size="2.5" text-anchor="middle" class="face-number">1</text>
+    </g>
+    <g data-patch="back-4" data-face="2">
+      <polygon points="65.000,110.713 81.000,83.000 97.000,110.713" fill="#cce9de" />
+      <text x="81.0" y="101.47520861406802" font-size="3.4" text-anchor="middle" class="patch-label">MOON</text>
+      <text x="81.0" y="104.72520861406802" font-size="2.5" text-anchor="middle" class="face-number">2</text>
+    </g>
+    <g data-patch="back-5" data-face="2">
+      <polygon points="81.000,83.000 97.000,110.713 113.000,83.000" fill="#cce9de" />
+      <text x="97.0" y="92.237604307034" font-size="3.4" text-anchor="middle" class="patch-label">MOON</text>
+      <text x="97.0" y="95.487604307034" font-size="2.5" text-anchor="middle" class="face-number">2</text>
+    </g>
+    <g data-patch="back-6" data-face="3">
+      <polygon points="97.000,110.713 113.000,83.000 129.000,110.713" fill="#e2dcfa" />
+      <text x="113.0" y="101.47520861406802" font-size="3.4" text-anchor="middle" class="patch-label">STAR</text>
+      <text x="113.0" y="104.72520861406802" font-size="2.5" text-anchor="middle" class="face-number">3</text>
+    </g>
+    <g data-patch="back-7" data-face="3">
+      <polygon points="113.000,83.000 129.000,110.713 145.000,83.000" fill="#e2dcfa" />
+      <text x="129.0" y="92.237604307034" font-size="3.4" text-anchor="middle" class="patch-label">STAR</text>
+      <text x="129.0" y="95.487604307034" font-size="2.5" text-anchor="middle" class="face-number">3</text>
+    </g>
+    <g data-patch="back-8" data-face="1">
+      <polygon points="129.000,110.713 145.000,83.000 161.000,110.713" fill="#fde6ae" />
+      <text x="145.0" y="101.47520861406802" font-size="3.4" text-anchor="middle" class="patch-label">SUN</text>
+      <text x="145.0" y="104.72520861406802" font-size="2.5" text-anchor="middle" class="face-number">1</text>
+    </g>
+    <g data-patch="back-9" data-face="1">
+      <polygon points="145.000,83.000 161.000,110.713 177.000,83.000" fill="#fde6ae" />
+      <text x="161.0" y="92.237604307034" font-size="3.4" text-anchor="middle" class="patch-label">SUN</text>
+      <text x="161.0" y="95.487604307034" font-size="2.5" text-anchor="middle" class="face-number">1</text>
+    </g>
+    <g data-patch="back-10" data-face="2">
+      <polygon points="161.000,110.713 177.000,83.000 193.000,110.713" fill="#cce9de" />
+      <text x="177.0" y="101.47520861406802" font-size="3.4" text-anchor="middle" class="patch-label">MOON</text>
+      <text x="177.0" y="104.72520861406802" font-size="2.5" text-anchor="middle" class="face-number">2</text>
+    </g>
+    <polyline points="33.000,55.287 49.000,83.000" class="fold" />
+    <polyline points="33.000,110.713 49.000,83.000" class="fold" />
+    <polyline points="49.000,83.000 65.000,55.287" class="crease" />
+    <polyline points="49.000,83.000 65.000,110.713" class="crease" />
+    <polyline points="65.000,55.287 81.000,83.000" class="crease" />
+    <polyline points="65.000,110.713 81.000,83.000" class="crease" />
+    <polyline points="81.000,83.000 97.000,55.287" class="fold" />
+    <polyline points="81.000,83.000 97.000,110.713" class="fold" />
+    <polyline points="97.000,55.287 113.000,83.000" class="crease" />
+    <polyline points="97.000,110.713 113.000,83.000" class="crease" />
+    <polyline points="113.000,83.000 129.000,55.287" class="crease" />
+    <polyline points="113.000,83.000 129.000,110.713" class="crease" />
+    <polyline points="129.000,55.287 145.000,83.000" class="fold" />
+    <polyline points="129.000,110.713 145.000,83.000" class="fold" />
+    <polyline points="145.000,83.000 161.000,55.287" class="crease" />
+    <polyline points="145.000,83.000 161.000,110.713" class="crease" />
+    <polyline points="161.000,55.287 177.000,83.000" class="crease" />
+    <polyline points="161.000,110.713 177.000,83.000" class="crease" />
+    <polyline points="17.000,83.000 177.000,83.000" class="fold" />
+    <polygon points="17.000,83.000 33.000,55.287 193.000,55.287 177.000,83.000 193.000,110.713 33.000,110.713" class="cut" />
+    <polyline points="177.000,83.000 194.500,83.000" class="guide" />
+    <circle cx="197" cy="83" r="2.6" class="step-badge" />
+    <text x="197" y="83" font-size="3" text-anchor="middle" dominant-baseline="central">1</text>
+    <polyline points="129.000,55.287 129.000,52.587" class="guide" />
+    <circle cx="129.0" cy="49.98718707889797" r="2.6" class="step-badge" />
+    <text x="129.0" y="49.98718707889797" font-size="3" text-anchor="middle" dominant-baseline="central">2</text>
+    <polyline points="97.000,55.287 97.000,52.587" class="guide" />
+    <circle cx="97.0" cy="49.98718707889797" r="2.6" class="step-badge" />
+    <text x="97.0" y="49.98718707889797" font-size="3" text-anchor="middle" dominant-baseline="central">3</text>
+    <polyline points="33.000,55.287 33.000,52.587" class="guide" />
+    <circle cx="33.0" cy="49.98718707889797" r="2.6" class="step-badge" />
+    <text x="33.0" y="49.98718707889797" font-size="3" text-anchor="middle" dominant-baseline="central">4</text>
+  </g>
+  <text x="17" y="124" font-size="5.3" font-weight="700">Fold and join</text>
+  <circle cx="19.6" cy="134" r="2.6" class="step-badge" />
+  <text x="19.6" y="134" font-size="3" text-anchor="middle" dominant-baseline="central">1</text>
+  <text x="26" y="135.0" font-size="3.35">Fold the long crease with print facing out. Use small tape loops between the layers.</text>
+  <text x="26" y="139.8" font-size="3.35">Pre-crease every diagonal both ways, then lay the strip with the TAPE marks up.</text>
+  <circle cx="19.6" cy="148" r="2.6" class="step-badge" />
+  <text x="19.6" y="148" font-size="3" text-anchor="middle" dominant-baseline="central">2</text>
+  <text x="26" y="149.0" font-size="3.35">Hold the right end down. Fold the long left section toward you on crease 2.</text>
+  <circle cx="19.6" cy="157" r="2.6" class="step-badge" />
+  <text x="19.6" y="157" font-size="3" text-anchor="middle" dominant-baseline="central">3</text>
+  <text x="26" y="158.0" font-size="3.35">Fold the section with the left-end tab toward you on crease 3. Tuck the triangle next to the</text>
+  <text x="26" y="162.8" font-size="3.35">overhanging TAPE flap underneath the other TAPE tab.</text>
+  <circle cx="19.6" cy="171" r="2.6" class="step-badge" />
+  <text x="19.6" y="171" font-size="3" text-anchor="middle" dominant-baseline="central">4</text>
+  <text x="26" y="172.0" font-size="3.35">Fold the overhanging flap on crease 4. Tape the two marked surfaces together.</text>
+  <text x="17" y="190" font-size="5.3" font-weight="700">Flex</text>
+  <text x="17" y="198" font-size="3.35">Pinch three alternating corners and open from the center. If it stays closed,</text>
+  <text x="17" y="203" font-size="3.35">flatten it, rotate it 60°, and try again.</text>
+  <g id="face-previews">
+    <polyline points="17.000,214.000 193.000,214.000" class="divider" />
+    <text x="17" y="225" font-size="5.3" font-weight="700">Assembled faces</text>
+    <g id="face-1">
+      <g data-patch="front-5" data-face="1">
+        <polygon points="43.000,254.000 65.000,254.000 54.000,273.053" fill="#fde6ae" class="preview-patch" />
+        <text x="54.0" y="260.3508529610859" font-size="2.34" text-anchor="middle" class="patch-label">SUN</text>
+        <text x="54.0" y="262.5852279610859" font-size="1.71875" text-anchor="middle" class="face-number">1</text>
+      </g>
+      <g data-patch="front-6" data-face="1">
+        <polygon points="43.000,254.000 54.000,273.053 32.000,273.053" fill="#fde6ae" class="preview-patch" />
+        <text x="43.0" y="266.7017059221718" font-size="2.34" text-anchor="middle" class="patch-label">SUN</text>
+        <text x="43.0" y="268.9360809221718" font-size="1.71875" text-anchor="middle" class="face-number">1</text>
+      </g>
+      <g data-patch="back-2" data-face="1">
+        <polygon points="43.000,254.000 32.000,273.053 21.000,254.000" fill="#fde6ae" class="preview-patch" />
+        <text x="32.0" y="260.3508529610859" font-size="2.34" text-anchor="middle" class="patch-label">SUN</text>
+        <text x="32.0" y="262.5852279610859" font-size="1.71875" text-anchor="middle" class="face-number">1</text>
+      </g>
+      <g data-patch="back-3" data-face="1">
+        <polygon points="43.000,254.000 21.000,254.000 32.000,234.947" fill="#fde6ae" class="preview-patch" />
+        <text x="31.999999999999996" y="247.6491470389141" font-size="2.34" text-anchor="middle" class="patch-label">SUN</text>
+        <text x="31.999999999999996" y="249.8835220389141" font-size="1.71875" text-anchor="middle" class="face-number">1</text>
+      </g>
+      <g data-patch="back-8" data-face="1">
+        <polygon points="43.000,254.000 32.000,234.947 54.000,234.947" fill="#fde6ae" class="preview-patch" />
+        <text x="43.0" y="241.29829407782825" font-size="2.34" text-anchor="middle" class="patch-label">SUN</text>
+        <text x="43.0" y="243.53266907782825" font-size="1.71875" text-anchor="middle" class="face-number">1</text>
+      </g>
+      <g data-patch="back-9" data-face="1">
+        <polygon points="43.000,254.000 54.000,234.947 65.000,254.000" fill="#fde6ae" class="preview-patch" />
+        <text x="54.0" y="247.6491470389141" font-size="2.34" text-anchor="middle" class="patch-label">SUN</text>
+        <text x="54.0" y="249.8835220389141" font-size="1.71875" text-anchor="middle" class="face-number">1</text>
+      </g>
+    </g>
+    <g id="face-2">
+      <g data-patch="front-2" data-face="2">
+        <polygon points="105.000,254.000 127.000,254.000 116.000,273.053" fill="#cce9de" class="preview-patch" />
+        <text x="116.0" y="260.3508529610859" font-size="2.34" text-anchor="middle" class="patch-label">MOON</text>
+        <text x="116.0" y="262.5852279610859" font-size="1.71875" text-anchor="middle" class="face-number">2</text>
+      </g>
+      <g data-patch="front-7" data-face="2">
+        <polygon points="105.000,254.000 116.000,273.053 94.000,273.053" fill="#cce9de" class="preview-patch" />
+        <text x="105.0" y="266.7017059221718" font-size="2.34" text-anchor="middle" class="patch-label">MOON</text>
+        <text x="105.0" y="268.9360809221718" font-size="1.71875" text-anchor="middle" class="face-number">2</text>
+      </g>
+      <g data-patch="front-8" data-face="2">
+        <polygon points="105.000,254.000 94.000,273.053 83.000,254.000" fill="#cce9de" class="preview-patch" />
+        <text x="94.0" y="260.3508529610859" font-size="2.34" text-anchor="middle" class="patch-label">MOON</text>
+        <text x="94.0" y="262.5852279610859" font-size="1.71875" text-anchor="middle" class="face-number">2</text>
+      </g>
+      <g data-patch="back-4" data-face="2">
+        <polygon points="105.000,254.000 83.000,254.000 94.000,234.947" fill="#cce9de" class="preview-patch" />
+        <text x="94.0" y="247.6491470389141" font-size="2.34" text-anchor="middle" class="patch-label">MOON</text>
+        <text x="94.0" y="249.8835220389141" font-size="1.71875" text-anchor="middle" class="face-number">2</text>
+      </g>
+      <g data-patch="back-5" data-face="2">
+        <polygon points="105.000,254.000 94.000,234.947 116.000,234.947" fill="#cce9de" class="preview-patch" />
+        <text x="105.0" y="241.29829407782825" font-size="2.34" text-anchor="middle" class="patch-label">MOON</text>
+        <text x="105.0" y="243.53266907782825" font-size="1.71875" text-anchor="middle" class="face-number">2</text>
+      </g>
+      <g data-patch="back-10" data-face="2">
+        <polygon points="105.000,254.000 116.000,234.947 127.000,254.000" fill="#cce9de" class="preview-patch" />
+        <text x="116.0" y="247.6491470389141" font-size="2.34" text-anchor="middle" class="patch-label">MOON</text>
+        <text x="116.0" y="249.8835220389141" font-size="1.71875" text-anchor="middle" class="face-number">2</text>
+      </g>
+    </g>
+    <g id="face-3">
+      <g data-patch="front-3" data-face="3">
+        <polygon points="167.000,254.000 189.000,254.000 178.000,273.053" fill="#e2dcfa" class="preview-patch" />
+        <text x="178.0" y="260.3508529610859" font-size="2.34" text-anchor="middle" class="patch-label">STAR</text>
+        <text x="178.0" y="262.5852279610859" font-size="1.71875" text-anchor="middle" class="face-number">3</text>
+      </g>
+      <g data-patch="front-4" data-face="3">
+        <polygon points="167.000,254.000 178.000,273.053 156.000,273.053" fill="#e2dcfa" class="preview-patch" />
+        <text x="167.0" y="266.7017059221718" font-size="2.34" text-anchor="middle" class="patch-label">STAR</text>
+        <text x="167.0" y="268.9360809221718" font-size="1.71875" text-anchor="middle" class="face-number">3</text>
+      </g>
+      <g data-patch="front-9" data-face="3">
+        <polygon points="167.000,254.000 156.000,273.053 145.000,254.000" fill="#e2dcfa" class="preview-patch" />
+        <text x="156.0" y="260.3508529610859" font-size="2.34" text-anchor="middle" class="patch-label">STAR</text>
+        <text x="156.0" y="262.5852279610859" font-size="1.71875" text-anchor="middle" class="face-number">3</text>
+      </g>
+      <g data-patch="back-1" data-face="3">
+        <polygon points="167.000,254.000 145.000,254.000 156.000,234.947" fill="#e2dcfa" class="preview-patch" />
+        <text x="156.0" y="247.6491470389141" font-size="2.34" text-anchor="middle" class="patch-label">STAR</text>
+        <text x="156.0" y="249.8835220389141" font-size="1.71875" text-anchor="middle" class="face-number">3</text>
+      </g>
+      <g data-patch="back-6" data-face="3">
+        <polygon points="167.000,254.000 156.000,234.947 178.000,234.947" fill="#e2dcfa" class="preview-patch" />
+        <text x="167.0" y="241.29829407782825" font-size="2.34" text-anchor="middle" class="patch-label">STAR</text>
+        <text x="167.0" y="243.53266907782825" font-size="1.71875" text-anchor="middle" class="face-number">3</text>
+      </g>
+      <g data-patch="back-7" data-face="3">
+        <polygon points="167.000,254.000 178.000,234.947 189.000,254.000" fill="#e2dcfa" class="preview-patch" />
+        <text x="178.0" y="247.6491470389141" font-size="2.34" text-anchor="middle" class="patch-label">STAR</text>
+        <text x="178.0" y="249.8835220389141" font-size="1.71875" text-anchor="middle" class="face-number">3</text>
+      </g>
+    </g>
+  </g>
+</svg>
